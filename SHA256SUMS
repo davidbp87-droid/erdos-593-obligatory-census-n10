@@ -1,0 +1,8 @@
+ead9d822bdbe1741ef3dc04c9482b6f82be0db12f607991b36d7592c5fd12ea7  ./README.md
+e167bda64b71f6d65c0fb04d84968144e0dcf7f281cd06aec19a6a27683d7cb3  ./SUBMISSION.md
+ee851e3ed91016ac386dd9e3f68bdce417ef10ea6d4fc4d5c007b65ab53c303e  ./code/census.c
+ccf51dda534d032be3c31bae6c00529e4b2f9ac157fd02de9bdddda998a5ee3f  ./code/census2.cpp
+2a8c1e6018f893a50feb683af98d6501a0a04bebd9bb5c8fa3799b1733ed17be  ./code/verify.py
+e3bd7a7f6884dd27dc84c361794fb7c8ce3c88e9ba378ee809b3cd05c68998ca  ./data/census.log
+5bd6d732c8d6430c146c9e824ece8a4e01ed81c0a79b104fa6b2cafaa389a366  ./data/claimed.json
+9570feeb61d14ab2e32d00671eec4801a06f5a5ab5fee586d559f127d8907547  ./run.sh
